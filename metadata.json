@@ -1,0 +1,6 @@
+{
+  "name": "NOVYRA",
+  "description": "NOVYRA (نوفيرا) - المنصة الاجتماعية العالمية الفاخرة من الجيل الجديد: فيديوهات قصيرة، بث مباشر، صناع محتوى، مراسلات، وهدايا رقمية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

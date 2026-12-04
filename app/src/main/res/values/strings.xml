@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">NOVYRA</string>
+    <string name="tagline">المنصة الاجتماعية العالمية من الجيل الجديد</string>
+    <string name="tab_home">الرئيسية</string>
+    <string name="tab_shorts">شورتس</string>
+    <string name="tab_create">نشر</string>
+    <string name="tab_live">بث مباشر</string>
+    <string name="tab_messages">الرسائل</string>
+    <string name="tab_profile">حسابي</string>
+    <string name="gifts_store">متجر الهدايا الفاخرة</string>
+    <string name="ai_assistant">مساعد نوفيرا الذكي</string>
+    <string name="admin_panel">لوحة الإدارة والتحكم</string>
+    <string name="broadcast_notifications">إرسال إشعار عام للجميع</string>
+    <string name="create_custom_gift">إنشاء هدية خاصة</string>
+</resources>
